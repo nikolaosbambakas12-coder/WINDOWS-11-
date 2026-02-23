@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Windows 11 Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main id="desktop" tabindex="0" aria-label="Desktop">
+        <div class="start-menu" id="startMenu" role="dialog" aria-label="Start menu" aria-hidden="true">
+            <h3 class="start-title">Pinned Apps</h3>
+            <div class="pins" id="pins" role="list">
+                <button class="tile" role="listitem" aria-label="File Explorer">📁<span>Explorer</span></button>
+                <button class="tile" role="listitem" aria-label="Settings">⚙️<span>Settings</span></button>
+                <button class="tile" role="listitem" aria-label="Edge">🌐<span>Browser</span></button>
+                <button class="tile" role="listitem" aria-label="Store">🛒<span>Store</span></button>
+            </div>
+        </div>
+
+        <div class="taskbar" role="navigation" aria-label="Taskbar">
+            <button id="startBtn" class="start-btn" aria-haspopup="dialog" aria-controls="startMenu" aria-expanded="false">
+                <!-- simple Windows glyph (SVG) -->
+                <svg viewBox="0 0 48 48" width="24" height="24" aria-hidden="true">
+                    <path fill="#000" d="M6 6l16-2v18L6 14zM26 4l16-2v18L26 22zM6 26l16-2v18L6 42zM26 24l16-2v18L26 40z" />
+                </svg>
+                <span class="sr-only">Start</span>
+            </button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
